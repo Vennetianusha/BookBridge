@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" width="320" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2540"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.38"/>
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="420" fill="url(#bg)"/>
+  <rect x="0" y="0" width="20" height="420" fill="url(#spine)"/>
+  <circle cx="290" cy="40" r="90" fill="#10b981" opacity="0.10"/>
+  <g opacity="0.22" stroke="#10b981" stroke-width="1.6" fill="none">
+        <line x1="210" y1="70" x2="275" y2="115"/><line x1="275" y1="115" x2="235" y2="175"/>
+        <line x1="210" y1="70" x2="175" y2="135"/><line x1="175" y1="135" x2="235" y2="175"/>
+        <circle cx="210" cy="70" r="8" fill="#10b981"/><circle cx="275" cy="115" r="10" fill="#10b981"/>
+        <circle cx="235" cy="175" r="7" fill="#10b981"/><circle cx="175" cy="135" r="6" fill="#10b981"/>
+      </g>
+  <rect x="36" y="42" width="128" height="24" rx="12" fill="#ffffff" opacity="0.14"/>
+  <text x="48" y="58" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#10b981" letter-spacing="0.9">CS • ALGORITHMS</text>
+  <rect x="36" y="108" width="44" height="4" rx="2" fill="#10b981"/>
+  <text x="36" y="156" font-family="Plus Jakarta Sans, Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Introduction to</text>
+  <text x="36" y="188" font-family="Plus Jakarta Sans, Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Algorithms</text>
+  <line x1="36" y1="318" x2="284" y2="318" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="36" y="348" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#e2e8f0">Thomas H. Cormen</text>
+  <text x="36" y="374" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#cbd5e1" opacity="0.9">4th Edition</text>
+  <text x="284" y="374" text-anchor="end" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="10" font-weight="700" fill="#10b981" letter-spacing="1.2">BOOKBRIDGE</text>
+  <rect x="0" y="410" width="320" height="10" fill="#10b981"/>
+</svg>

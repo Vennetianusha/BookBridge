@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" width="320" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.38"/>
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="420" fill="url(#bg)"/>
+  <rect x="0" y="0" width="20" height="420" fill="url(#spine)"/>
+  <circle cx="290" cy="40" r="90" fill="#fde047" opacity="0.10"/>
+  <g opacity="0.24" fill="none" stroke="#fde047" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M210 85l-24 25 24 25"/>
+        <path d="M258 85l24 25-24 25"/>
+        <line x1="242" y1="78" x2="226" y2="142"/>
+      </g>
+  <rect x="36" y="42" width="128" height="24" rx="12" fill="#ffffff" opacity="0.14"/>
+  <text x="48" y="58" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fde047" letter-spacing="0.9">PROG • PYTHON</text>
+  <rect x="36" y="108" width="44" height="4" rx="2" fill="#fde047"/>
+  <text x="36" y="156" font-family="Plus Jakarta Sans, Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Python Crash</text>
+  <text x="36" y="188" font-family="Plus Jakarta Sans, Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Course</text>
+  <line x1="36" y1="318" x2="284" y2="318" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="36" y="348" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#e2e8f0">Eric Matthes</text>
+  <text x="36" y="374" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#cbd5e1" opacity="0.9">3rd Edition</text>
+  <text x="284" y="374" text-anchor="end" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="10" font-weight="700" fill="#fde047" letter-spacing="1.2">BOOKBRIDGE</text>
+  <rect x="0" y="410" width="320" height="10" fill="#fde047"/>
+</svg>

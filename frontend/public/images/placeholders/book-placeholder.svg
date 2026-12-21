@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" width="320" height="420">
+  <rect width="320" height="420" fill="#0f2540"/>
+  <rect x="0" y="0" width="20" height="420" fill="#09182b"/>
+  <rect x="36" y="150" width="44" height="4" rx="2" fill="#10b981"/>
+  <text x="36" y="198" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="24" font-weight="800" fill="#ffffff">Academic</text>
+  <text x="36" y="230" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="24" font-weight="800" fill="#ffffff">Textbook</text>
+  <text x="36" y="264" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">BookBridge Verified Edition</text>
+  <rect x="0" y="410" width="320" height="10" fill="#10b981"/>
+</svg>
