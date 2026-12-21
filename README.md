@@ -2,7 +2,8 @@
 
 ### *Reuse Books. Share Knowledge.*
 
-A full-stack **student-to-student academic textbook reuse marketplace** built with **React**, **Spring Boot 3 (Java 21)**, **Spring Security + JWT**, and **MySQL 8**. Visitors can immediately browse, search, and filter textbooks without logging in, while authentication is required only when taking actions such as reserving, donating, exchanging, wishlisting, messaging, or listing a book.
+BookBridge is a full-stack academic book marketplace that helps students save money and reduce book wastage by connecting them to buy, sell, donate, and exchange pre-owned textbooks. It makes affordable academic resources easier to discover and access through a centralized platform.Developed using React.js, Java 21, Spring Boot 3, Spring Security, JWT, Spring Data JPA, and MySQL 8, the platform features book listings, search, filtering, reservations, and secure user access.
+Students can browse available books without logging in, while authentication is required to list books, make requests, and manage transactions.
 
 ![Java 21](https://img.shields.io/badge/Java-21-0f2540?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot 3.3.5](https://img.shields.io/badge/Spring%20Boot-3.3.5-059669?style=flat-square&logo=springboot&logoColor=white)
