@@ -49,7 +49,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://github.com/your-username/bookbridge"
+                  href="https://github.com/Vennetianusha/BookBridge"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 hover:text-emerald-400 transition"

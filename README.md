@@ -261,7 +261,7 @@ BookBridge/
 
 ### 1. Clone the Repository
 ```powershell
-git clone https://github.com/YOUR_USERNAME/BookBridge.git
+git clone https://github.com/Vennetianusha/BookBridge.git
 cd BookBridge
 ```
 
