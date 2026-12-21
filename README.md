@@ -13,25 +13,8 @@ Students can browse available books without logging in, while authentication is 
 ![MySQL 8](https://img.shields.io/badge/MySQL-8-4479a1?style=flat-square&logo=mysql&logoColor=white)
 ![Maven Wrapper](https://img.shields.io/badge/Maven-3.9.9%20(mvnw)-c71a36?style=flat-square&logo=apachemaven&logoColor=white)
 
----
 
-## Table of Contents
 
-- [Project Overview](#project-overview)
-- [Features](#features)
-- [Screenshots](#screenshots)
-- [Technology Stack](#technology-stack)
-- [System Architecture](#system-architecture)
-- [Application Workflow & Status Lifecycle](#application-workflow--status-lifecycle)
-- [Database Design](#database-design)
-- [Project Structure](#project-structure)
-- [Installation and Setup (Windows PowerShell)](#installation-and-setup-windows-powershell)
-- [API Documentation](#api-documentation)
-- [Security](#security)
-- [Testing](#testing)
-- [Deployment](#deployment)
-- [Future Enhancements](#future-enhancements)
-- [Limitations](#limitations)
 
 ---
 
